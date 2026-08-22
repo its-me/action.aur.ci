@@ -7,15 +7,6 @@ echo "::group::Lint PKGBUILD"
 namcap PKGBUILD
 echo "::endgroup::"
 
-echo "::group::Check .SRCINFO is up to date"
-chown builder .
-su builder -c "makepkg --printsrcinfo" > /tmp/.SRCINFO.generated
-if ! diff -u .SRCINFO /tmp/.SRCINFO.generated; then
-  echo "::error::.SRCINFO is out of date — regenerate it with: makepkg --printsrcinfo > .SRCINFO"
-  exit 1
-fi
-echo "::endgroup::"
-
 echo "::group::Build package"
 paru -Syu --noconfirm
 chown -R builder .

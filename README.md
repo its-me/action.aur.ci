@@ -4,7 +4,7 @@ Custom Action for continuous integration of AUR packages.
 
 ## Purpose
 
-Runs on every push and pull request against an AUR package repository. It lints the `PKGBUILD` with `namcap`, verifies that `.SRCINFO` is up to date, builds the package, and — on pushes to `main` — publishes a GitHub release with the built package artifact.
+Runs on every push and pull request against an AUR package repository. It lints the `PKGBUILD` with `namcap`, builds the package, and — on pushes to `main` — publishes a GitHub release with the built package artifact.
 
 ## Usage
 
