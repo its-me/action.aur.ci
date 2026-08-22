@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-cd "${GITHUB_WORKSPACE}"
+cd "${GITHUB_WORKSPACE}/${PKG_PATH}"
 
 echo "::group::Lint PKGBUILD"
 namcap PKGBUILD

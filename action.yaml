@@ -7,6 +7,10 @@ branding:
   color: blue
 
 inputs:
+  path:
+    description: Directory containing the PKGBUILD to build
+    required: false
+    default: '.'
   github-token:
     description: GitHub token for creating releases
     required: false
@@ -16,4 +20,5 @@ runs:
   using: docker
   image: Dockerfile
   env:
+    PKG_PATH: ${{ inputs.path }}
     GITHUB_TOKEN: ${{ inputs.github-token }}
