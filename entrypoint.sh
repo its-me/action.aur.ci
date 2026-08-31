@@ -13,7 +13,7 @@ chown -R builder .
 su builder -c "paru -B . --noconfirm --skipreview --noprogressbar --removemake --mflags '--nocheck'"
 echo "::endgroup::"
 
-if [ "${GITHUB_EVENT_NAME}" = "push" ] && [ "${GITHUB_REF}" = "refs/heads/main" ]; then
+if [ "${GITHUB_REF_NAME}" = "main" ]; then
   echo "::group::Create release"
   git config --global --add safe.directory "${GITHUB_WORKSPACE}"
   _ver=$(grep '^pkgver=' PKGBUILD | cut -d= -f2)
