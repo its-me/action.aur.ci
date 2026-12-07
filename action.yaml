@@ -1,4 +1,4 @@
-name: AUR Package CI
+name: AUR package CI
 description: Continuous integration for AUR packages
 author: Sergey Kanafyev
 

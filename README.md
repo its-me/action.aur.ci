@@ -1,4 +1,4 @@
-# AUR Package CI
+# AUR package CI
 
 Custom Action for continuous integration of AUR packages.
 
